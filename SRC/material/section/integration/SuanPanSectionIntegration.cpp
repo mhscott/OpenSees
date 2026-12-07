@@ -167,8 +167,8 @@ SuanPanSectionIntegration::getFiberLocations(int nFibers, double *yi, double *zi
 
   int Ny = y.size();
   if (Ny < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberLocations - yi " << nFibers
-	   << " requested, but only " << Ny << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberLocations - yi " << nFibers
+	//   << " requested, but only " << Ny << " stored" << endln;
   }
   
   for (int i = 0; i < Ny; i++)
@@ -181,8 +181,8 @@ SuanPanSectionIntegration::getFiberLocations(int nFibers, double *yi, double *zi
 
   int Nz = z.size();
   if (Nz < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberLocations - zi " << nFibers
-	   << " requested, but only " << Nz << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberLocations - zi " << nFibers
+	 //  << " requested, but only " << Nz << " stored" << endln;
   }
   
   for (int i = 0; i < Nz; i++)
@@ -201,8 +201,8 @@ SuanPanSectionIntegration::getFiberWeights(int nFibers, double *wt)
 
   int Narea = area.size();
   if (Narea < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberWeights - area " << nFibers
-	   << " requested, but only " << Narea << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberWeights - area " << nFibers
+	//   << " requested, but only " << Narea << " stored" << endln;
   }
   
   for (int i = 0; i < Narea; i++)
@@ -221,8 +221,8 @@ SuanPanSectionIntegration::getFiberSectorials(int nFibers, double *o)
 
   int Nomega = omega.size();
   if (Nomega < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberSectorials - omega " << nFibers
-	   << " requested, but only " << Nomega << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberSectorials - omega " << nFibers
+	//   << " requested, but only " << Nomega << " stored" << endln;
   }
 
   for (int i = 0; i < Nomega; i++)
@@ -241,8 +241,8 @@ SuanPanSectionIntegration::getFiberWarpingDerivatives(int nFibers, double *pyi, 
 
   int Npy = py.size();
   if (Npy < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberWarpingDerivatives - pyi " << nFibers
-	   << " requested, but only " << Npy << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberWarpingDerivatives - pyi " << nFibers
+	//   << " requested, but only " << Npy << " stored" << endln;
   }
 
   for (int i = 0; i < Npy; i++)
@@ -255,8 +255,8 @@ SuanPanSectionIntegration::getFiberWarpingDerivatives(int nFibers, double *pyi, 
 
   int Npz = pz.size();
   if (Npz < nFibers) {
-    opserr << "SuanPanSectionIntegration::getFiberWarpingDerivatives - pzi " << nFibers
-	   << " requested, but only " << Npz << " stored" << endln;
+    //opserr << "SuanPanSectionIntegration::getFiberWarpingDerivatives - pzi " << nFibers
+	//   << " requested, but only " << Npz << " stored" << endln;
   }
   
   for (int i = 0; i < Npz; i++)
