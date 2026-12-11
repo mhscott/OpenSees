@@ -153,6 +153,7 @@
 #define MAT_TAG_Bond_SP01                       27
 #define MAT_TAG_Hysteretic2			28
 #define MAT_TAG_SteelDRC			29
+#define MAT_TAG_SteelDRCV			35
 #define MAT_TAG_Concrete04                      30
 #define MAT_TAG_SecantConcrete                  31
 #define MAT_TAG_ContinuumUniaxial               32
@@ -912,6 +913,9 @@
 #define ELE_TAG_CurvedPipe                      270
 #define ELE_TAG_PML3DVISCOUS               271 // Amin Pakzad
 #define ELE_TAG_MEFI_3D        			  272 // C. N. Lopez
+#define ELE_TAG_TenNodeTetrahedronUP       273
+#define ELE_TAG_SSPtetUP                   274
+#define ELE_TAG_Tri31UP                    275
 
 #define FRN_TAG_Coulomb            1
 #define FRN_TAG_VelDependent       2
